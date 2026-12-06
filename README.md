@@ -182,6 +182,14 @@ I like taking a real problem from **first sketch → working system**: model the
 
 <img src="./assets/profile/section-accent.svg" width="96" height="8" alt=""/>
 
+### GitHub Wrapped · 2025—26
+
+<a href="./assets/profile/github-wrapped-2025-26.mp4"><img width="100%" src="./assets/profile/github-wrapped-2025-26-poster.png" alt="Open the 20-second GitHub Wrapped video: 1,122 contributions, activity rhythm, longest streak, and languages"/></a>
+
+<div align="center"><a href="./assets/profile/github-wrapped-2025-26.mp4">▶ Watch your 20-second year in code</a></div>
+
+<br/>
+
 <img width="100%" src="./leetcode.svg" alt="LeetCode: solved count, difficulty breakdown, and earned badges"/>
 
 <img width="100%" src="./profile-3d-contrib/profile-south-season-animate.svg" alt="Animated southern-season 3D GitHub contribution calendar with contribution and language summaries"/>
